@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{5521d69a-8f6d-44d0-b627-0ba5f2581ca6}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{0258f5ff-50fe-440f-96c8-3159e07c7c64}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{1c71ef51-a4cc-402c-882d-072dc974d416}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{e7efe0c8-ee5e-48dc-8fe6-4b222b270832}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{89db4bf8-21bc-4fd4-b025-1c788f9f4135}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="zmd402_dlms.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="crc16.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="dlms.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="hdlc.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="serial.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="util.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="transport.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="zmd402_dlms-Debug.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="zmd402_dlms-Release.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="crc16.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="dlms.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="hdlc.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="serial.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="util.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="transport.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+# Install as /etc/zmd402_dlms.cfg, or set ZMD402_DLMS_CONFIG to an absolute filename.
+working_directory = "/projects";
+
+# Relative -c, -o, -O, -R and -L paths are resolved from working_directory.
+# Keep lp_column_map.csv available here, or select an absolute map path with -c.
